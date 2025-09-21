@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="ITLandscapeMap" name="IT Landscape Map">
+    <mxGraphModel dx="2368" dy="1316" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-1" value="Обслуживание в отделениях" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="160" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-2" value="Управление IT" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-3" value="Управление депозитами&lt;div&gt;(бэк-офис)&lt;/div&gt;" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-4" value="Колл-центр конторы" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="480" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-5" value="Колл-центр партнера" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="560" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-7" value="Продажи в отделениях" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="280" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-8" value="Продажи через колл-центр" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="480" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-9" value="Оповещения клиентов" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="680" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-10" value="Обслуживание депозитов" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="880" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-11" value="Рабочие места" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="160" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-12" value="Сайт (PHP+React)" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-13" value="Система колл-центра" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-14" value="Заведение обращений&lt;div&gt;Интеграция с АБС&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="480" width="160" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-15" value="СМС-шлюз" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-16" value="Создание депозита&lt;div&gt;Загрузка доков&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="160" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-17" value="Excel-калькулятор ставок&lt;div&gt;Расчет кредитного риска&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="320" width="160" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-18" value="Интернет-банк&lt;div&gt;(платежи, счета, etc)&lt;/div&gt;" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="240" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-19" value="СМС о ставках" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="320" width="160" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Kdbyyh5HIrTK6gqvyGB8-20" value="Управление кредитами (бэк-офис)" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="400" width="160" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
